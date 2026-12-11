@@ -1,0 +1,8 @@
+streamlit
+google-genai
+pandas
+fpdf2
+pillow
+uharfbuzz
+plotly
+qrcode
